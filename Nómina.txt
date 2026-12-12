@@ -1,0 +1,34 @@
+Nombre = matias
+Apellidos = castaño
+Cargo = Directivo
+Género = Masculino
+Salario por día = $150000.00
+Días trabajados = 30
+Otros ingresos = $200000.00
+Pagos por salud = $10000.00
+Aporte pensiones = $70000.00
+Sueldo mensual = $4620000.00
+------------------------------
+Nombre = mariana
+Apellidos = gaviria
+Cargo = Estratégico
+Género = Femenino
+Salario por día = $130000.00
+Días trabajados = 31
+Otros ingresos = $460000.00
+Pagos por salud = $100000.00
+Aporte pensiones = $20000.00
+Sueldo mensual = $4370000.00
+------------------------------
+Nombre = andres
+Apellidos = jaramillo
+Cargo = Operativo
+Género = Masculino
+Salario por día = $200000.00
+Días trabajados = 20
+Otros ingresos = $300000.00
+Pagos por salud = $120000.00
+Aporte pensiones = $160000.00
+Sueldo mensual = $4020000.00
+------------------------------
+Total nómina = $13010000.00
